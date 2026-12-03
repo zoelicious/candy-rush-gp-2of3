@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Candy Rush GP — a 3-lap race through the Sugar Loop</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #a9e8b8;
+    font-family: 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif;
+  }
+  #sugar-canvas {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<canvas id="sugar-canvas" width="1280" height="800"></canvas>
+<!-- Candy Rush GP: 3 laps, 8 candy cars, keyboard only. No network, no files
+     outside game/. Open with any static server, e.g. `node serve.ts`. -->
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
